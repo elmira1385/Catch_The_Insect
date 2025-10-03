@@ -6,45 +6,45 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Catch_The_Insect</title>
   </head>
-  <body class="h-screen  bg-[#516dff]">
-    <main class="flex flex-col justify-center items-center">
-    <div class=" flex flex-col justify-center items-center  h-screen gap-5">
+  <body class="h-screen  bg-[#516dff] overflow-hidden">
+    <main class="h-[100%]">
+    <div class="allScreen flex flex-col justify-center items-center  h-screen gap-5">
       <h1 class="text-[32px] text-white">Catch The Insect</h1>
-      <button class="bg-white p-4 text-[#516dff] text-[14px]">Play Game</button>
+      <button id="start" class="bg-white p-4 text-[#516dff] text-[14px]" >Play Game</button>
     </div>
-    <div class="flex flex-col justify-center items-center  h-screen gap-10">
+    <div class="allScreen flex flex-col justify-center items-center  h-screen gap-10">
       <h1 class="text-[32px] text-white">What is your "favorite" insect?</h1>
       <ul class="flex gap-6 ">
         <li>
-          <button class=" border-2 group border-white p-6 w-[150px] h-[150px] flex flex-col justify-center items-center gap-2">
+          <button class="selectBtmInsect border-2 group border-white p-6 w-[150px] h-[150px] flex flex-col justify-center items-center gap-2">
             <p class="text-white text-[14px] group-hover:text-[#516dff]">Fly</p>
-            <img class="w-[100px] h-[100px] object-contain " src="src/img/fly_PNG3946.png" >
+            <img class="w-[100px] h-[100px] object-contain " src="./src/img/fly_PNG3946.png" />
           </button>
         </li>
-        <li>
-          <button class=" border-2 group border-white p-6 w-[150px] h-[150px] flex flex-col justify-center items-center gap-4">
+        <li >
+          <button class="selectBtmInsect border-2 group border-white p-6 w-[150px] h-[150px] flex flex-col justify-center items-center gap-4">
             <p class="text-white text-[14px] group-hover:text-[#516dff]">Mosquito</p>
-            <img class="w-[100px] h-[100px] object-contain " src="src/img/mosquito_PNG18175.png" >
+            <img class="w-[100px] h-[100px] object-contain " src="./src/img/mosquito_PNG18175.png" />
           </button>
         </li>
-        <li>
-          <button class=" border-2 group border-white p-6 w-[150px] h-[150px] flex flex-col justify-center items-center gap-4">
+        <li >
+          <button class="selectBtmInsect border-2 group border-white p-6 w-[150px] h-[150px] flex flex-col justify-center items-center gap-4">
             <p class="text-white text-[14px] group-hover:text-[#516dff]">Spider</p>
-            <img class="w-[100px] h-[100px] object-contain " src="src/img/spider_PNG12.png" >
+            <img class="w-[100px] h-[100px] object-contain " src="./src/img/spider_PNG12.png" />
           </button>
         </li>
-        <li>
-          <button class=" border-2 group border-white p-6 w-[150px] h-[150px] flex flex-col justify-center items-center ">
+        <li >
+          <button class="selectBtmInsect border-2 group border-white p-6 w-[150px] h-[150px] flex flex-col justify-center items-center ">
             <p class="text-white text-[14px] group-hover:text-[#516dff]">Roach</p>
-            <img class="w-[100px] h-[100px] object-contain " src="src/img/roach_PNG12163.png" >
+            <img class="w-[100px] h-[100px] object-contain " src="./src/img/roach_PNG12163.png" />
           </button>
         </li>
       </ul>
     </div>
-    <div class="h-screen relative w-screen">
-      <p class="absolute top-16 left-5 text-[22px] text-white">Time: <span></span>:<span></span></p>
-      <p  class="absolute top-16 right-5 text-[22px] text-white" >Score: <span></span></p>
-      <p class="matn">
+    <div id="containerAdd" class="allScreen h-screen relative ">
+      <span class="absolute top-[20px] left-[20px] text-[22px] text-white">Time: <span id="time"></span></span>
+      <span class="absolute top-[20px] right-[20px] text-[22px] text-white" >Score: <span id="score"></span></span>
+      <p id="massage" class="matn">
         Are you annoyed yet? 
         <br>
         You are playing an impossible game!!
