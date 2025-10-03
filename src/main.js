@@ -6,8 +6,8 @@ const timeEl=document.getElementById("time")
 const scoreEl=document.getElementById("score")
 const massageEl=document.getElementById("massage")
 const containerAddEl=document.getElementById("containerAdd")
-const second=0;
-const score=0;
+let second=0;
+let score=0;
 let pickInsectUp={}
 
 startEl.addEventListener("click",()=>{
@@ -20,7 +20,7 @@ choose.addEventListener("click",()=>{
     const src=img.getAttribute("src");
     pickInsectUp={src};
     allScreenEl[1].classList.add("up")
-    settimeout(newInsect,1000);
+    setTimeout(newInsect,1000);
     startGame()
 })
 })
@@ -29,6 +29,7 @@ function startGame(){
 }
 
 function startTime(){
+    
     let minute=Math.floor(second/60);
     let secondes=second%60
     minute=minute<10 ? `0${minute}` : minute
@@ -44,7 +45,7 @@ function newInsect(){
     const {x,y}=randomMain()
     insert.style.top=`${y}px`;
     insert.style.left=`${x}px`;
-    insert.innerHTML=`<img src="${pickInsectUp.src}"/>`;
+    insert.innerHTML=`<img src="${pickInsectUp.src }"/>`;
     insert.addEventListener("click",catchThem)
     containerAddEl.appendChild(insert)
     
@@ -59,18 +60,18 @@ function randomMain(){
 function catchThem(){
     startScore()
     this.classList.add("caught")
-    setTimeout(() => this.remove(), 2000)
+    setTimeout(() => this.remove(), 1000)
     addThem()
 
 }
 function addThem(){
-    settimeout(newInsect,1000)
-    settimeout(newInsect,1500)
+    setTimeout(newInsect,1000)
+    setTimeout(newInsect,1500)
 }
 function startScore(){
     score++
     if(score>19){
-        massageEl.classList.add("matn")
+        massageEl.classList.add("show")
     }
     scoreEl.innerHTML=`${score}`
 
