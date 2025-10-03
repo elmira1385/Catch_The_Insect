@@ -20,7 +20,7 @@ choose.addEventListener("click",()=>{
     const src=img.getAttribute("src");
     pickInsectUp={src};
     allScreenEl[1].classList.add("up")
-    setTimeout(newInsect,1000);
+    setTimeout(newInsect,100);
     startGame()
 })
 })
@@ -60,7 +60,7 @@ function randomMain(){
 function catchThem(){
     startScore()
     this.classList.add("caught")
-    setTimeout(() => this.remove(), 1000)
+    setTimeout(() => this.remove(), 100)
     addThem()
 
 }
